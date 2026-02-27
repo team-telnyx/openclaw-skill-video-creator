@@ -1,0 +1,15 @@
+# Music files — download via music/download_music.sh
+music/*.mp3
+
+# Workfiles / output
+workfiles/
+*.mp4
+*.wav
+frames/
+vo_clips/
+mixed_audio.mp3
+
+# Python
+__pycache__/
+*.pyc
+.env

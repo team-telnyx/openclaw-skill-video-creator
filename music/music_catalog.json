@@ -1,0 +1,233 @@
+{
+  "description": "Background music tracks for video-creator skill. All tracks are royalty-free from Pixabay.",
+  "music_dir": "skills/video-creator/assets/music/",
+  "categories": [
+    "dynamic",
+    "calm",
+    "chill",
+    "epic",
+    "corporate"
+  ],
+  "tracks": [
+    {
+      "id": "dynamic_01",
+      "filename": "dynamic_01.mp3",
+      "category": "dynamic",
+      "title": "Technology",
+      "artist": "The_Mountain",
+      "duration_seconds": 66,
+      "description": "Energetic electronic beat, perfect for tech demos",
+      "source": "https://pixabay.com/music/electronic-technology-485572/",
+      "license": "Pixabay License (free, no attribution)"
+    },
+    {
+      "id": "dynamic_02",
+      "filename": "dynamic_02.mp3",
+      "category": "dynamic",
+      "title": "Technology - Tech Technology",
+      "artist": "PaulYudin",
+      "duration_seconds": 132,
+      "description": "Upbeat, modern synth-driven track",
+      "source": "https://pixabay.com/music/electronic-technology-tech-technology-484304/",
+      "license": "Pixabay License"
+    },
+    {
+      "id": "dynamic_03",
+      "filename": "dynamic_03.mp3",
+      "category": "dynamic",
+      "title": "Technology",
+      "artist": "NastelBom",
+      "duration_seconds": 111,
+      "description": "Progressive electronic with rising energy",
+      "source": "https://pixabay.com/music/electronic-technology-463386/",
+      "license": "Pixabay License"
+    },
+    {
+      "id": "dynamic_04",
+      "filename": "dynamic_04.mp3",
+      "category": "dynamic",
+      "title": "Technology",
+      "artist": "Eliveta",
+      "duration_seconds": 147,
+      "description": "Fast-paced, motivational electronic",
+      "source": "https://pixabay.com/music/electronic-technology-474054/",
+      "license": "Pixabay License"
+    },
+    {
+      "id": "calm_01",
+      "filename": "calm_01.mp3",
+      "category": "calm",
+      "title": "Ambient - Calm - V2",
+      "artist": "SenorMusica81",
+      "duration_seconds": 132,
+      "description": "Peaceful ambient pads, soft and airy",
+      "source": "https://pixabay.com/music/ambient-ambient-calm-v2-456853/",
+      "license": "Pixabay License"
+    },
+    {
+      "id": "calm_02",
+      "filename": "calm_02.mp3",
+      "category": "calm",
+      "title": "Ambient - Ambient Music",
+      "artist": "PaulYudin",
+      "duration_seconds": 129,
+      "description": "Ambient soundscape, gentle and floating",
+      "source": "https://pixabay.com/music/ambient-ambient-ambient-music-482398/",
+      "license": "Pixabay License"
+    },
+    {
+      "id": "calm_03",
+      "filename": "calm_03.mp3",
+      "category": "calm",
+      "title": "Peace of Mind",
+      "artist": "Clavier-Music",
+      "duration_seconds": 113,
+      "description": "Calm ambient music, minimalist and soothing",
+      "source": "https://pixabay.com/music/ambient-peace-of-mind-calm-ambient-music-341056/",
+      "license": "Pixabay License"
+    },
+    {
+      "id": "calm_04",
+      "filename": "calm_04.mp3",
+      "category": "calm",
+      "title": "Calm Background Music Ambient Guitar",
+      "artist": "DELOSound",
+      "duration_seconds": 150,
+      "description": "Light acoustic guitar with subtle electronics",
+      "source": "https://pixabay.com/music/ambient-calm-background-music-ambient-guitar-298550/",
+      "license": "Pixabay License"
+    },
+    {
+      "id": "chill_01",
+      "filename": "chill_01.mp3",
+      "category": "chill",
+      "title": "Good Night - Lofi Cozy Chill",
+      "artist": "FASSounds",
+      "duration_seconds": 147,
+      "description": "Lo-fi hip hop, relaxed and cozy",
+      "source": "https://pixabay.com/music/beats-good-night-lofi-cozy-chill-music-160166/",
+      "license": "Pixabay License"
+    },
+    {
+      "id": "chill_02",
+      "filename": "chill_02.mp3",
+      "category": "chill",
+      "title": "Lofi Study - Calm Peaceful Chill Hop",
+      "artist": "FASSounds",
+      "duration_seconds": 147,
+      "description": "Smooth lo-fi beats for focus and relaxation",
+      "source": "https://pixabay.com/music/beats-lofi-study-calm-peaceful-chill-hop-112191/",
+      "license": "Pixabay License"
+    },
+    {
+      "id": "chill_03",
+      "filename": "chill_03.mp3",
+      "category": "chill",
+      "title": "Coverless Book (Lofi)",
+      "artist": "AmbientAUDIOVISION",
+      "duration_seconds": 264,
+      "description": "Lo-fi beats, chill and dreamy atmosphere",
+      "source": "https://pixabay.com/music/beats-coverless-book-lofi-186307/",
+      "license": "Pixabay License"
+    },
+    {
+      "id": "chill_04",
+      "filename": "chill_04.mp3",
+      "category": "chill",
+      "title": "Lo-Fi Postcard",
+      "artist": "Free_Audio_Library",
+      "duration_seconds": 145,
+      "description": "Lo-fi chill beat, warm and nostalgic",
+      "source": "https://pixabay.com/music/beats-lofi-chill-beat-lo-fi-postcard-366049/",
+      "license": "Pixabay License"
+    },
+    {
+      "id": "epic_01",
+      "filename": "epic_01.mp3",
+      "category": "epic",
+      "title": "Epic - Cinematic Epic",
+      "artist": "PaulYudin",
+      "duration_seconds": 166,
+      "description": "Cinematic orchestral build with dramatic crescendo",
+      "source": "https://pixabay.com/music/adventure-epic-cinematic-epic-482367/",
+      "license": "Pixabay License"
+    },
+    {
+      "id": "epic_02",
+      "filename": "epic_02.mp3",
+      "category": "epic",
+      "title": "Risk",
+      "artist": "StudioKolomna",
+      "duration_seconds": 72,
+      "description": "Intense cinematic trailer music, short and powerful",
+      "source": "https://pixabay.com/music/main-title-risk-136788/",
+      "license": "Pixabay License"
+    },
+    {
+      "id": "epic_03",
+      "filename": "epic_03.mp3",
+      "category": "epic",
+      "title": "Epic Hollywood Trailer",
+      "artist": "Good_B_Music",
+      "duration_seconds": 121,
+      "description": "Hollywood-style epic with choir and drums",
+      "source": "https://pixabay.com/music/main-title-epic-hollywood-trailer-9489/",
+      "license": "Pixabay License"
+    },
+    {
+      "id": "epic_04",
+      "filename": "epic_04.mp3",
+      "category": "epic",
+      "title": "Epic Cinematic",
+      "artist": "NastelBom",
+      "duration_seconds": 132,
+      "description": "Inspiring hybrid electronic/orchestral",
+      "source": "https://pixabay.com/music/adventure-epic-cinematic-473268/",
+      "license": "Pixabay License"
+    },
+    {
+      "id": "corporate_01",
+      "filename": "corporate_01.mp3",
+      "category": "corporate",
+      "title": "Soft Corporate Presentation",
+      "artist": "The_Mountain",
+      "duration_seconds": 118,
+      "description": "Professional, clean, presentation-ready",
+      "source": "https://pixabay.com/music/corporate-soft-corporate-presentation-background-music-450661/",
+      "license": "Pixabay License"
+    },
+    {
+      "id": "corporate_02",
+      "filename": "corporate_02.mp3",
+      "category": "corporate",
+      "title": "Presentation Corporate",
+      "artist": "ElephantGreen",
+      "duration_seconds": 152,
+      "description": "Light and professional with subtle rhythm",
+      "source": "https://pixabay.com/music/corporate-presentation-corporate-219493/",
+      "license": "Pixabay License"
+    },
+    {
+      "id": "corporate_03",
+      "filename": "corporate_03.mp3",
+      "category": "corporate",
+      "title": "Tutorial Technology",
+      "artist": "PaulYudin",
+      "duration_seconds": 130,
+      "description": "Uplifting corporate with piano, great for tutorials",
+      "source": "https://pixabay.com/music/corporate-tutorial-technology-182513/",
+      "license": "Pixabay License"
+    },
+    {
+      "id": "corporate_04",
+      "filename": "corporate_04.mp3",
+      "category": "corporate",
+      "title": "Technology",
+      "artist": "The_Mountain",
+      "duration_seconds": 146,
+      "description": "Minimal, modern, professional corporate background",
+      "source": "https://pixabay.com/music/corporate-technology-146973/",
+      "license": "Pixabay License"
+    }
+  ]
+}
